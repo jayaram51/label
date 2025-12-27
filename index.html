@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAMM PHENYL – Final Label</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* ================= GLOBAL ================= */
+*{
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+html, body{
+  width:100%;
+  height:100%;
+}
+
+body{
+  background:#eef2f5;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  margin:0;
+}
+
+/* ================= PRINT BUTTON ================= */
+.print-btn{
+  margin-bottom:15px;
+  padding:10px 22px;
+  font-size:14px;
+  font-weight:700;
+  border:none;
+  background:#2563eb;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+.print-btn:hover{
+  background:#1f3b73;
+}
+
+/* ================= LABEL ================= */
+.label{
+  width:24cm;
+  height:11.2cm;
+  display:grid;
+  grid-template-columns:1fr 1.4fr 1fr;
+  grid-template-rows:auto auto;
+  background:#ffffff;
+  border:1px solid #000;
+  overflow:hidden;
+  font-size:0.94em;
+}
+
+/* ================= SIDE PANELS ================= */
+.side{
+  background:#f0f7ff;
+  padding:14px;
+  font-size:12px;
+  color:#1e3a8a;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.section{margin-bottom:6px;}
+
+.section h4{
+  font-size:13px;
+  font-weight:800;
+  color:#2563eb;
+  margin-bottom:8px;
+  text-transform:uppercase;
+  border-bottom:1px solid #cbd5e1;
+  padding-bottom:2px;
+}
+
+.section ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.section li{
+  margin-bottom:4px;
+  padding-left:12px;
+  position:relative;
+}
+
+.section li::before{
+  content:"•";
+  position:absolute;
+  left:0;
+  color:#6bbf59;
+  font-weight:bold;
+}
+
+/* ================= CENTER ================= */
+.center{
+  background:#ffffff;
+  border-left:10px solid #6bbf59;
+  border-right:10px solid #6bbf59;
+  padding:18px 16px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.brand{
+  font-size:52px;
+  font-weight:900;
+  color:#1f3b73;
+  line-height:1;
+}
+
+.product{
+  font-size:44px;
+  font-weight:900;
+  color:#6bbf59;
+  line-height:1;
+}
+
+.subtitle{
+  font-size:14px;
+  font-weight:700;
+  color:#64748b;
+  letter-spacing:2px;
+  margin-top:6px;
+  text-transform:uppercase;
+}
+
+.ingredients{
+  font-size:12px;
+  font-weight:700;
+  color:#1f3b73;
+}
+
+.ingredients span{color:#6bbf59;}
+
+.tagline{
+  font-size:11px;
+  font-style:italic;
+  color:#64748b;
+}
+
+.quantity{
+  margin-top:12px;
+  font-size:14px;
+  font-weight:900;
+  color:#1f3b73;
+  background:#eef6ff;
+  padding:4px 10px;
+  border-radius:4px;
+}
+
+/* ================= RIGHT DETAILS ================= */
+.row{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:6px;
+  font-weight:600;
+}
+
+.address{
+  font-size:11px;
+  line-height:1.5;
+  color:#475569;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+  grid-column:1 / 4;
+  padding: 5px;
+  background:linear-gradient(90deg,#1f3b73,#2563eb,#6bbf59);
+  color:#ffffff;
+  font-size:14px;
+  font-weight:800;
+  text-align:center;
+  letter-spacing:1px;
+}
+
+/* ================= PRINT SETTINGS ================= */
+@media print{
+
+  body{
+    background:#ffffff;
+    margin:0;
+  }
+
+  .print-btn{
+    display:none;
+  }
+
+  .label{
+    margin:0;
+    border:1px solid #000;
+    page-break-after:always;
+  }
+
+  *{
+    -webkit-print-color-adjust:exact !important;
+    print-color-adjust:exact !important;
+  }
+}
+
+/* EXACT PAGE SIZE */
+@page{
+  size:24cm 11.2cm;
+  margin:0;
+}
+</style>
+</head>
+
+<body>
+
+<button class="print-btn" onclick="window.print()">Print Label</button>
+
+<div class="label">
+
+  <!-- LEFT -->
+  <div class="side">
+    <div class="section">
+      <h4>Directions for Use</h4>
+      <ul>
+        <li>Shake bottle well before use.</li>
+        <li>Dilute as recommended.</li>
+        <li>Spray on floors, bathrooms and toilets.</li>
+        <li>Mop evenly.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h4>Dilution Guide</h4>
+      <ul>
+        <li>1 part phenyl : 19 parts water</li>
+        <li>Do not use undiluted on delicate surfaces.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h4>Safe For</h4>
+      <ul>
+        <li>Toilets and Bathrooms</li>
+        <li>Tiles & Marble</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center">
+    <div class="brand">DAMM</div>
+    <div class="product">PHENYL</div>
+    <div class="subtitle">Advanced Surface Cleaner</div>
+
+    <img src="logo6.png" alt="DAMM Logo" style="height:110px;margin:10px 0">
+
+    <div class="ingredients">
+      Main Ingredients:<br>
+      <span>PINE OIL & CITRONELLA</span>
+    </div>
+
+    <div class="tagline">Helps Maintain Hygienic Surfaces</div>
+
+    <div class="quantity">Net Volume: 1 LITRE</div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="side">
+    <div class="section">
+      <h4>Safety First</h4>
+      <ul>
+        <li>Keep away from children</li>
+        <li>Avoid eye contact</li>
+        <li>Do not mix with acids</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h4>Manufacturing</h4>
+      <div class="row"><span>Batch:</span><span>_____</span></div>
+      <div class="row"><span>Mfg:</span><span>_____</span></div>
+      <div class="row"><span>Exp:</span><span>_____</span></div>
+      <div class="row"><span>MRP:</span><span>₹____</span></div>
+    </div>
+
+    <div class="address">
+      <b>Manufactured By:</b><br>
+      TM Solutions for Cleaning<br>
+      Visakhapatnam – 531173<br>
+      <b>HSN: 3402 | Made in India</b>
+    </div>
+  </div>
+
+  <div class="footer">
+    PREMIUM QUALITY • FRESH FRAGRANCE • LONG LASTING
+  </div>
+
+</div>
+
+</body>
+</html>
